@@ -7,7 +7,7 @@
 [点此下载谷歌浏览器](https://www.google.cn/chrome/)
 
 
-【地址2】：https://www.921kp1.com/ 请注意,http后面有个s,如果网站打不开,可以在网址前面加https,     如: https://www.921kp1.com
+【地址2】：https://www.921kp3.com/ 请注意,http后面有个s,如果网站打不开,可以在网址前面加https,     如: https://www.921kp3.com
 
 【地址3】：https://www.921kp2.com/ 请注意,http后面有个s,如果网站打不开,可以在网址前面加https,      如: https://www.921kp2.com 
 
